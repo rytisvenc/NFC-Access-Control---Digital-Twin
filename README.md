@@ -28,7 +28,7 @@ The digital twin communicates with the ESP32 via USB Serial and supports simulat
 - 7 Observer V2 tests
 - 3 USB communication tests
 
-- <img width="1409" height="680" alt="NFC_USB_Observer_V2_slx" src="https://github.com/user-attachments/assets/defc1fa0-f741-416b-816f-807e4a435e21" />
+<img width="1421" height="679" alt="NFC_USB_Observer_V2_slx" src="https://github.com/user-attachments/assets/969cea82-84df-4dfd-8fd5-0988696437fe" />
 
 
 These results validate the selected simulation scenarios. Physical hardware integration is evaluated separately.
